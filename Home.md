@@ -1,4 +1,5 @@
 [USDS home page](http://www.it-dc.org/projects/USDS)
+
 USDS: Universal serialized data structures (or $S), a binary format which can replace XML and JSON completely. The main differences between XML and JSON are:
 * Integer numbers are used instead of text names for Tags/Keys . The relationship between the numbers and the texts names are defined in the "Dictionary". The dictionary can be added to a USDS document optionally.
 * There are no closing tags.
